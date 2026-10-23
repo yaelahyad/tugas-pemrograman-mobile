@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'theme/app_theme.dart';
 import 'widgets/app_button.dart';
@@ -26,7 +25,8 @@ class ProfilePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const double d = 2;
+    // d = digit terakhir NIM ganjil (9 % 2 = 1)
+    const double d = 1;
 
     return Scaffold(
       appBar: AppBar(
@@ -53,9 +53,9 @@ class ProfilePage extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  const Text('Deswinta Dwi Putri'),
+                  const Text('Thoriq Ziyad Rahman'),
                   const SizedBox(height: 10),
-                  const Text('NIM: 20240801222'),
+                  const Text('NIM: 20240801139'),
                   const SizedBox(height: 8),
                   const Text(
                     'Program Studi: Teknik Informatika',
@@ -71,7 +71,7 @@ class ProfilePage extends StatelessWidget {
                   const AppButton(
                     label: 'Kunjungi GitHub Saya',
                     icon: Icons.code,
-                    url: 'https://github.com/USERNAME_KAMU',
+                    url: 'https://github.com/yaelahyad',
                     height: 42,
                     borderRadius: 6,
                   ),
